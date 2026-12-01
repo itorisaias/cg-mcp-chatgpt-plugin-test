@@ -1,0 +1,10 @@
+{
+  "name": "customergauge-test",
+  "version": "0.1.0",
+  "description": "Test plugin: connects Claude to a CustomerGauge test MCP server and adds one simple skill.",
+  "author": {
+    "name": "CustomerGauge"
+  },
+  "homepage": "https://www.customergauge.com",
+  "keywords": ["customergauge", "test", "mcp"]
+}
