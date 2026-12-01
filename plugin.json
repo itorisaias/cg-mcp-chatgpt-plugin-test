@@ -8,7 +8,10 @@
     "url": "https://www.customergauge.com"
   },
   "homepage": "https://www.customergauge.com",
-  "keywords": ["customergauge", "test"],
+  "keywords": [
+    "customergauge",
+    "test"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
@@ -17,12 +20,16 @@
         "longDescription": "A test plugin that connects ChatGPT to a CustomerGauge test MCP server and adds a skill that checks the connection.",
         "developerName": "CustomerGauge",
         "category": "Productivity",
-        "capabilities": ["Read"],
+        "capabilities": [
+          "Read"
+        ],
         "websiteURL": "https://www.customergauge.com",
         "defaultPrompt": [
           "Test the CustomerGauge connection."
-        ]
+        ],
+        "logo": "./assets/logo.png"
       }
     }
-  }
+  },
+  "logo": "./assets/logo.png"
 }
