@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "customergauge-test": {
+      "type": "streamable-http",
+      "url": "https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
+    }
+  }
+}
