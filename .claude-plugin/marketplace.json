@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "customergauge-test",
+  "description": "CustomerGauge test plugin marketplace for Claude Code",
+  "owner": {
+    "name": "CustomerGauge"
+  },
+  "plugins": [
+    {
+      "name": "customergauge-test",
+      "source": "./",
+      "description": "Test plugin: connects Claude to a CustomerGauge test MCP server and adds one simple skill.",
+      "version": "0.1.0",
+      "author": {
+        "name": "CustomerGauge"
+      },
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "customergauge-test",
+  "version": "0.1.0",
+  "description": "Test plugin: connects Cursor to a CustomerGauge test MCP server and adds one simple skill.",
+  "author": {
+    "name": "CustomerGauge",
+    "url": "https://www.customergauge.com"
+  },
+  "homepage": "https://www.customergauge.com",
+  "keywords": ["customergauge", "test", "mcp"]
+}
