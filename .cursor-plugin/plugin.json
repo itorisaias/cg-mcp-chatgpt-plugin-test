@@ -7,5 +7,10 @@
     "url": "https://www.customergauge.com"
   },
   "homepage": "https://www.customergauge.com",
-  "keywords": ["customergauge", "test", "mcp"]
+  "keywords": [
+    "customergauge",
+    "test",
+    "mcp"
+  ],
+  "logo": "assets/icon.png"
 }
