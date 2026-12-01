@@ -1,17 +1,82 @@
-# CustomerGauge test plugin for ChatGPT
+# CustomerGauge test plugin
 
-A test plugin to check that ChatGPT can add a plugin from a repository. It contains:
+A test plugin to check that a client can add a plugin from a repository. It contains:
 
-- `plugin.json`: the plugin manifest.
+- `plugin.json`: the plugin manifest (ChatGPT and Codex format), with the CustomerGauge logo in `assets/logo.png`.
 - `mcp.json`: one MCP server, the CustomerGauge test server. It signs in with OAuth (CIMD), so the first use opens the CustomerGauge sign-in page.
 - `skills/customergauge-hello/SKILL.md`: one simple skill that checks the connection with the `getMe` tool.
-- `.agents/plugins/marketplace.json`: lets the repository be added as a marketplace as well.
+- `.agents/plugins/marketplace.json`: lets this repository be added as a marketplace in Codex and ChatGPT.
 
 The MCP server is a temporary test environment and will be removed. Do not rely on it.
 
+**MCP URL:** `https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp`
+
+Repository URL: `https://github.com/itorisaias/cg-mcp-chatgpt-plugin-test`
+
 ## Add it
 
-- **ChatGPT:** add this repository as a plugin source in the Plugins settings, or add the MCP URL by hand with Add custom MCP server: `https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp`.
-- **Codex:** `codex plugin marketplace add <this repository URL>`, then install `customergauge-test`.
+Each client has its own steps. The plugin files in this repository are in the ChatGPT and Codex format, so for the other clients you add only the MCP server by its URL.
 
-Then ask: "Test the CustomerGauge connection."
+### ChatGPT
+
+1. Open Settings > Plugins (or Apps and connectors, depending on the version).
+2. Add the repository as a plugin source, or add the MCP server by hand with Add custom MCP server and the URL above.
+3. Install or enable `CustomerGauge (test)` and sign in when the CustomerGauge page opens.
+
+### Codex
+
+```
+codex plugin marketplace add https://github.com/itorisaias/cg-mcp-chatgpt-plugin-test
+```
+
+Then install `customergauge-test` from the marketplace.
+
+### Claude (claude.ai)
+
+1. Open Settings > Connectors.
+2. Choose Add custom connector and paste the MCP URL above.
+3. Connect and sign in on the CustomerGauge page.
+
+### Claude Code (terminal)
+
+```
+claude mcp add --transport http customergauge-test https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp
+```
+
+Then run `/mcp` inside Claude Code and authenticate `customergauge-test`.
+
+### Cursor
+
+Add this to `~/.cursor/mcp.json` (or the project's `.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "customergauge-test": {
+      "url": "https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp"
+    }
+  }
+}
+```
+
+Then open Cursor Settings > Tools & MCP, find `customergauge-test`, and click Connect or Sign in.
+
+### Kiro
+
+Add the same server to Kiro's MCP configuration (`.kiro/settings/mcp.json` in the project, or `~/.kiro/settings/mcp.json` for all projects):
+
+```json
+{
+  "mcpServers": {
+    "customergauge-test": {
+      "url": "https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp"
+    }
+  }
+}
+```
+
+Then reopen the MCP panel in Kiro and sign in when prompted.
+
+## Test
+
+Ask: "Test the CustomerGauge connection." The skill calls `getMe` and reports the signed-in user.
