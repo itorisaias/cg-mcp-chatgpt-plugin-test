@@ -14,6 +14,14 @@ Download `customergauge-test-chatgpt.zip` from this repository (the `main` branc
 
 Direct link: `https://github.com/itorisaias/cg-mcp-chatgpt-plugin-test/raw/main/customergauge-test-chatgpt.zip`
 
+## Claude zip
+
+`customergauge-test-claude.zip` is the same test plugin in Claude's format (`.claude-plugin/plugin.json`, `.mcp.json`, skill). Download it and upload it in Claude: Customize > Plugins > upload (or Settings > Plugins, depending on the version).
+
+Direct link: `https://github.com/itorisaias/cg-mcp-chatgpt-plugin-test/raw/main/customergauge-test-claude.zip`
+
+Its source folder is `claude-plugin/`.
+
 The zip is rebuilt from the files in this repository. If you change a file, rebuild it with `zip -qr customergauge-test-chatgpt.zip plugin.json mcp.json assets skills`.
 
 The MCP server is a temporary test environment and will be removed. Do not rely on it.

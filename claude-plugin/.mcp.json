@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "customergauge-test": {
+      "type": "http",
+      "url": "https://wujclowdcuwhcwwj4aq7xq6nxe0wrkfd.lambda-url.eu-west-1.on.aws/mcp"
+    }
+  }
+}
