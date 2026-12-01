@@ -2,34 +2,36 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "customergauge-test",
   "version": "0.1.0",
-  "description": "Test plugin: connects ChatGPT to a CustomerGauge test MCP server and adds one simple skill.",
+  "description": "Connect your CustomerGauge account to ChatGPT: check your sign-in and see which user you are.",
   "author": {
     "name": "CustomerGauge",
     "url": "https://www.customergauge.com"
   },
   "homepage": "https://www.customergauge.com",
-  "keywords": [
-    "customergauge",
-    "test"
-  ],
+  "keywords": ["customergauge", "nps", "surveys", "customer-feedback"],
+  "logo": "./assets/logo.png",
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "CustomerGauge (test)",
-        "shortDescription": "Test plugin for the CustomerGauge MCP",
-        "longDescription": "A test plugin that connects ChatGPT to a CustomerGauge test MCP server and adds a skill that checks the connection.",
+        "displayName": "CustomerGauge",
+        "shortDescription": "Your CustomerGauge account in ChatGPT",
+        "longDescription": "CustomerGauge is the customer-feedback platform for NPS, surveys and reports. Connect it to ChatGPT to check your CustomerGauge connection and see which account and role you are signed in with.\n\n- Sign in once with your CustomerGauge username and password (and your authenticator code, if your account uses it).\n- Ask who you are signed in as.\n\nFor CustomerGauge users. This version is a test: it only reads your user profile and changes nothing. Your data stays in CustomerGauge.",
         "developerName": "CustomerGauge",
         "category": "Productivity",
         "capabilities": [
-          "Read"
+          "Check the CustomerGauge connection",
+          "Show the signed-in user and role"
         ],
         "websiteURL": "https://www.customergauge.com",
         "defaultPrompt": [
-          "Test the CustomerGauge connection."
+          "Test the CustomerGauge connection.",
+          "Who am I signed in as in CustomerGauge?"
         ],
+        "brandColor": "#A8559A",
+        "brandColorDark": "#C77BC0",
+        "composerIcon": "./assets/icon.png",
         "logo": "./assets/logo.png"
       }
     }
-  },
-  "logo": "./assets/logo.png"
+  }
 }
