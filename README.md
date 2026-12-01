@@ -6,6 +6,15 @@ A test plugin to check that a client can add a plugin from a repository. It cont
 - `mcp.json`: one MCP server, the CustomerGauge test server. It signs in with OAuth (CIMD), so the first use opens the CustomerGauge sign-in page.
 - `skills/customergauge-hello/SKILL.md`: one simple skill that checks the connection with the `getMe` tool.
 - `.agents/plugins/marketplace.json`: lets this repository be added as a marketplace in Codex and ChatGPT.
+- `customergauge-test-chatgpt.zip`: the same plugin packed for ChatGPT's "Upload plugin" (archive at the root, one plugin).
+
+## Download the ChatGPT zip
+
+Download `customergauge-test-chatgpt.zip` from this repository (the `main` branch) and upload it in ChatGPT: Plugins > Add > click to upload.
+
+Direct link: `https://github.com/itorisaias/cg-mcp-chatgpt-plugin-test/raw/main/customergauge-test-chatgpt.zip`
+
+The zip is rebuilt from the files in this repository. If you change a file, rebuild it with `zip -qr customergauge-test-chatgpt.zip plugin.json mcp.json assets skills`.
 
 The MCP server is a temporary test environment and will be removed. Do not rely on it.
 
